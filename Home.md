@@ -51,6 +51,17 @@ repositories {
 
 Start in activity/fragment/dialog
 
+  `spectrum = findViewById(R.id.spectrum)`
+   `spectrum!!.type = Type.MEDIA //set Type(Type.PROGRESS,Type.VOICE)`
+
+   `var startAnim: Button = findViewById(R.id.start_anim)`
+
+   `startAnim.setOnClickListener {`
+
+   `spectrum!!.startAnim(Type.MEDIA) //start anim`
+
+   `}`
+
   
 ![Screen_recording_20250420_114534](https://github.com/user-attachments/assets/8e6fd99a-9ccf-47f9-9071-a882b1014c7f)
 ![Screen_recording_20250420_114935](https://github.com/user-attachments/assets/51e2332c-82e1-4d94-b189-c7e751d92a19)
